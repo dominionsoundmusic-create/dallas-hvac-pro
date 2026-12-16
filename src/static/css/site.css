@@ -297,6 +297,8 @@ tbody th { color: var(--navy); background: var(--tint); }
 .panel p:last-child, .panel ul:last-child { margin-bottom: 0; }
 .panel--do { border-top: 5px solid #1f8a4c; }
 .panel--dont { border-top: 5px solid #c2410c; }
+.band--navy .facts li { background: var(--white); color: var(--ink); }
+.band--navy .facts li a:not(.btn) { color: var(--link); }
 .band--navy .panel { background: var(--navy-2); border-color: rgba(255, 255, 255, .15); color: #e6eef8; }
 .reason-num { display: inline-flex; width: 34px; height: 34px; border-radius: 50%; background: var(--orange); color: var(--navy); font-weight: 800; align-items: center; justify-content: center; margin-bottom: 10px; }
 
